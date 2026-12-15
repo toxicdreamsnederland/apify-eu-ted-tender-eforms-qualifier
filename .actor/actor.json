@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-ted-tender-eforms-qualifier",
+  "title": "EU TED Public Tender eForms Harvester & Qualifier",
+  "description": "Queries the official EU TED API v3 by CPV code and country (NL/BE/DE/FR/EU) and outputs clean JSON/CSV tender rows with deterministic bid-fit scoring. $0.005/tender PPE.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
