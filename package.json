@@ -1,0 +1,14 @@
+{
+  "name": "apify-eu-ted-tender-eforms-qualifier",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Official EU TED API v3 Public Procurement eForms Harvester & Deterministic Bid-Qualification Scorer (0% PII, EU Open Data).",
+  "main": "src/main.mjs",
+  "scripts": {
+    "start": "node src/main.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "license": "MIT"
+}
