@@ -1,0 +1,44 @@
+{
+  "title": "EU TED Tender Qualifier Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "cpvCodes": {
+      "title": "CPV Codes",
+      "type": "array",
+      "editor": "stringList",
+      "default": [
+        "72000000",
+        "48000000"
+      ]
+    },
+    "countries": {
+      "title": "Buyer Countries (ISO3)",
+      "type": "array",
+      "editor": "stringList",
+      "default": [
+        "NLD",
+        "BEL",
+        "DEU"
+      ]
+    },
+    "keywords": {
+      "title": "Priority Keywords",
+      "type": "array",
+      "editor": "stringList",
+      "default": [
+        "cloud",
+        "software",
+        "security",
+        "ai"
+      ]
+    },
+    "limit": {
+      "title": "Max Notices",
+      "type": "integer",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 100
+    }
+  }
+}
